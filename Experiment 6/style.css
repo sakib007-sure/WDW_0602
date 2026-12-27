@@ -1,0 +1,81 @@
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #acaca0;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Heading Styling */
+h1 {
+    color: black;
+    margin-bottom: 30px;
+}
+
+/* Product Box Styling */
+.product-box {
+    display: inline-block;
+    width: 300px;                      /* Box Width */
+    background-color: white;        /* White background */
+    border: 2px solid gray;         /* BOrder color and thickness */
+    border-radius: 8px;               /* Rounded corners */
+    margin: 0 auto;                   /* Center the box horizontally */
+    /* The margin: 0 auto; technique is used to center block-level elements horizontally. */
+    padding: 15px;                    /* Inner Spacing inside box */
+}
+
+/* Product Image Styling */
+.product-box img {
+    width: 100%;                      /* Image takes full width of the box */
+    height: auto;                     /* Maintain aspect ratio */
+    border-radius: 5px;               /* Slightly Rounded corners for the image */
+}
+
+/* Product Title Styling */
+.product-box h2 {
+    color: black;                      /* Dark gray color for the title */
+    font-size: 20px;                 /* Slightly larger font size */
+    margin-top: 10px;                   /* Margin above and below the title */
+    width: 80%;                      /* Title takes full width of the box */
+}
+
+/* Product Description Styling */
+.description {
+    color: dimgray;                      /* Medium gray color for the description */
+    font-size: 14px;                  /* Slightly smaller font size */
+    margin: 10px 0;                 /* Margin above and below the description */
+}
+
+/* Product Price Styling */
+.price {
+    color: rgb(255, 0, 0);                      /* Red color for the price */
+    font-size: 18px;                  /* Slightly larger font size */
+    font-weight: bold;                /* Bold text for emphasis */
+    margin-bottom: 15px;                 /* Margin above the price */
+}
+
+/* Button Styling */
+button {
+    background-color: rgb(4, 0, 255);        /* Yellow background */
+    color: white;                     /* White text */
+    border: none;                     /* No border */
+    padding: 10px 20px;               /* Padding inside the button */
+    text-align: center;               /* Center the text */
+    text-decoration: none;            /* Remove underline from text */
+    display: inline-block;            /* Inline-block for proper spacing */
+    font-size: 16px;                  /* Font size for the button text */
+    margin-top: 10px;                 /* Margin above the button */
+    cursor: pointer;                  /* Pointer cursor on hover */
+    border-radius: 5px;               /* Rounded corners for the button */
+}
+ .original-price {
+    text-decoration: line-through;   /* Strikethrough for original price */
+    color: rgb(128, 128, 128);                      /* Gray color for the original price */
+    font-size: 14px;                  /* Slightly smaller font size */
+    margin-right: 10px;               /* Margin to the right of the original price */
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: darkorange;     /* Darker orange on hover */
+}
